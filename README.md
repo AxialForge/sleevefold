@@ -38,7 +38,6 @@ Edit `content/`, `assets/` and `config.json`, never `docs/`: every build deletes
 **Unfinished.**
 
 - The site is not online. Before that: trademark clearance of the name, the release audit, and the owner's yes.
-- `base` is `/`. For the planned address, axialforge.github.io/sleevefold/, it must be `/sleevefold/`, or the "not found" page has broken links.
 - `noindex` is still on. Turn it off when the site goes public.
 - `status` says "Coming to the App Store", and there is no store link yet.
 - `updated` is the date shown on the privacy and terms pages. Change it when those texts change.
