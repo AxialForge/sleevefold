@@ -56,3 +56,6 @@ footer .fine{flex-basis:100%;margin:6px 0 0;max-width:none;font-size:13px}
 @view-transition{navigation:auto}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}@view-transition{navigation:none}}
 @media print{.top,.find,.toc,footer,.stagebox,.pause{display:none}.cols,.how{display:block}}
+
+/* The drawn cards stay light in dark mode, so their number needs a fixed dark color. */
+.card-pic .no{color:#8f1d17}

@@ -4,7 +4,7 @@ Find what you see, then do what it says. If nothing helps, [write to us]({{conta
 
 ## First, make a backup
 
-Your library exists only on your iPhone until you save a backup somewhere else. **Don't delete the app to fix a problem.** That deletes your cards too.
+Your library is only on your iPhone, and in its iCloud backup if you use that, until you save a backup somewhere else. **Don't delete the app to fix a problem.** That deletes your cards too.
 
 ## The camera
 
@@ -76,5 +76,7 @@ The app can point out unusual printing, but it can miss fakes and it can be wron
 ## Tell us about it
 
 Use the [contact page]({{contact}}). Say which screen you were on, what you tapped, and which version you have (Settings, About).
+
+Only the newest version in the App Store gets repairs, so update first. Reports are read as time allows, and we can't promise an answer.
 
 Reports there are public. Leave out your name, your address and what your collection is worth. Never post a backup file.

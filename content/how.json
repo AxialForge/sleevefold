@@ -1,8 +1,8 @@
 {
  "scan": {"title": "Scan a card", "steps": ["Lay the card on a plain surface in another color.", "Hold the iPhone above it until the whole card is inside the corners.", "Keep still. The photo is taken by itself.", "The name appears. Bring the next card."]},
- "stand": {"title": "Bulk scan on a stand", "steps": ["Slide a card under the iPhone.", "Take your hand away and wait for the click.", "Take the card out. It is already counted.", "Slide in the next one."]},
+ "stand": {"title": "Bulk scan on a stand", "steps": ["Slide a card under the iPhone.", "Take your hand away and wait for the click.", "Take the card out. The app goes on by itself.", "Slide in the next one."]},
  "version": {"title": "Find the version", "steps": ["The app isn't sure and asks. Tap <b>Show me the differences</b>.", "Tilt your card under a lamp and see what sparkles.", "Tap the version that looks the same."]},
- "copies": {"title": "Four copies, one scan", "steps": ["Scan one of them.", "Tap <b>Quantity</b> and type 4.", "The library shows one stack with the number on it."]},
+ "copies": {"title": "Four copies, one scan", "steps": ["Scan one of them.", "Tap <b>Quantity</b> and type 4. The button is there when you count with the number pad.", "The library shows one stack with the number on it."]},
  "page": {"title": "Scan a binder page", "steps": ["Open your binder in the app at the page you want, and tap <b>Scan this page</b>.", "Fill the picture with the real page and press the button.", "Tilt the iPhone slowly. Each photo sees behind the glare of the others.", "Check the cards. Each one goes into the same pocket as at home."]},
  "putback": {"title": "Put a deleted card back", "steps": ["You delete a card.", "It waits in <b>Settings, Recently Deleted</b> for 30 days.", "Tap it and choose <b>Put back in the library</b>."]},
  "backup": {"title": "Take your library to a new iPhone", "steps": ["Tap <b>Make a backup</b> on the old iPhone.", "Save the file in iCloud Drive or on a computer.", "On the new iPhone, choose the file.", "Tap <b>Restore</b>. All cards and photos are there."]},

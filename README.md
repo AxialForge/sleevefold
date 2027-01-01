@@ -43,4 +43,11 @@ Edit `content/`, `assets/` and `config.json`, never `docs/`: every build deletes
 - `updated` is the date shown on the privacy and terms pages. Change it when those texts change.
 - The app already links to the planned address, so the site must be live before the app is released.
 
+**Take the site down, or go back.** You need to be signed in to GitHub as AxialForge.
+
+- Take it down: in the repo, open Settings, Pages. Beside "Your site is live at", open the menu and choose **Unpublish site**. This removes the site, not the files.
+- Go back to an older version: `git revert <commit>`, build, check, and push. Pages then publishes the older text.
+- Afterwards open the address in a private window to see that it worked. Copies can stay in caches for some minutes.
+- The app links to this site. If it stays down, the links in the app lead nowhere.
+
 `docs/appstore/privacy-policy.md`, named above, is in the app's own repo, not here.

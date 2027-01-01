@@ -2,7 +2,7 @@
 
 Last changed {{updated}}
 
-This policy is for {{name}}, an app for iPhone by {{developer}}. You can read it in the app too, under Settings, Privacy.
+This policy is for {{name}}, an app for iPhone by {{developer}}. The app has a version of it too, under Settings, Privacy.
 
 ## In short
 
@@ -22,7 +22,7 @@ The app never asks another service for anything about your cards. The list of ca
 
 ## iPhone search, widgets and Siri
 
-Your cards can appear in iPhone search and, if you add them, in widgets. For that, the iPhone keeps a copy of names, numbers and small pictures. That copy stays on the iPhone. Siri can say how many copies of a card you have.
+Your cards can appear in iPhone search and in widgets. For search, the iPhone keeps names, sets, numbers, languages, grades, certificate numbers and small pictures. For widgets, the app keeps a small copy of names, sets, numbers, grades, small pictures, binder names and pages, wishes and progress. It makes that copy even if you use no widgets. The app sends neither copy anywhere. Siri can say how many copies of a card you have.
 
 ## Sharing
 
@@ -34,7 +34,7 @@ Buttons that open a website, such as the manual or a grading certificate, leave 
 
 ## Deleting your data
 
-A card you delete stays under Settings, Recently Deleted for 30 days, so you can put it back. You can delete it there for good at any time. Deleting the app removes everything it stored on the iPhone. A deleted card can still be in a backup, in the safety copy the app makes when you replace your library, or in an old library it set aside. You can delete those two under Settings, Backup. Backups you saved elsewhere are yours to delete.
+A card you delete stays under Settings, Recently Deleted for 30 days, so you can put it back. You can delete it there for good at any time. Deleting the app removes everything it stored on the iPhone. A deleted card can still be in a backup, in the safety copy the app makes when you replace your library, or in an old library it set aside. You can delete those two under Settings, Backup. It can also still be in your iPhone's iCloud backup, if you use that. Backups you saved elsewhere are yours to delete.
 
 ## Children
 

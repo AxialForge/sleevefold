@@ -18,7 +18,7 @@ Your cards, photos and notes are yours. We claim no rights to them and don't rec
 
 ## Your backups
 
-Your library is only on your iPhone until you save a backup somewhere else. Making backups and keeping them safe is up to you. We have no copy and can't restore anything for you.
+Your library is only on your iPhone, and in its iCloud backup if you use that, until you save a backup somewhere else. Making backups and keeping them safe is up to you. We have no copy and can't restore anything for you.
 
 ## Estimates are not appraisals
 

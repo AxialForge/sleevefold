@@ -45,7 +45,7 @@ The button below it says how you hold things.
 
 [[version]]
 
-Every match gets a score. Below 90% the camera waits and shows the likeliest cards. Pick yours, or tap **None of these** and search by name. You can change that mark in Settings, under **Stop and ask**.
+Every match gets a score. Below 90% the camera waits and shows the likeliest cards. Fast and bulk scanning don't wait: cards the app isn't sure about go to Review. Pick yours, or tap **None of these** and search by name. You can change that mark in Settings, under **Stop and ask**.
 
 **Which version?** Tap **Show me the differences**. You see your own photo once for each version, with the spot to look at. Tap the one you have. **I can't tell** is a fine answer too.
 
@@ -71,7 +71,9 @@ Choose how you want to count, on the camera or in Settings under **Counting copi
 
 ## Serial numbers
 
-Every card you add gets its own number, such as #42. It never changes and is never used twice. Turn on **Visibility** in Settings, under **Serial number**, to see it. Write it on a sleeve or box, and search for #42 to find that card.
+Cards get a number when you add them, such as #42. Copies you count together share one, and copies you scan one by one each get their own. The number of a deleted card isn't given to another. Turn on **Visibility** in Settings, under **Serial number**, to see it. Write it on a sleeve or box, and search for #42 to find that card.
+
+Restoring a backup can change numbers. **Replace my library** goes back to the numbers in the backup, and cards you add after that can get numbers you have already written down. With **Add what is missing**, a card gets a new number if its old one is taken.
 
 ## Binders and boxes
 
@@ -93,13 +95,13 @@ Open a card and tap **Check quality**. Use a dark surface and take a close photo
 
 ## Wishes and trades
 
-Add wishes by name or from an empty spot. **Mark all spares for trade** keeps the best copy of every card for you. Both lists can be shared as text or as a picture.
+Add wishes by name or from an empty spot. **Mark all spares for trade** keeps one copy of every card for you: a favorite first, otherwise the one with the best photo. Both lists can be shared as text or as a picture.
 
 ## Delete and put back
 
 [[putback]]
 
-Deleted cards stay under **Settings, Recently Deleted** for 30 days. Tap one to put it back with its photo, notes and place. After that it is gone, unless it is in a backup.
+Deleted cards stay under **Settings, Recently Deleted** for 30 days. Tap one to put it back with its photo and notes. It also goes back to its place, if that is still free. After that it is gone, unless it is in a backup.
 
 ## Back up
 
@@ -108,6 +110,8 @@ Deleted cards stay under **Settings, Recently Deleted** for 30 days. Tap one to 
 1. Open **Settings, Backup** and tap **Make a backup**.
 2. Save the file in iCloud Drive or on a computer, not only on the iPhone.
 3. Do this after every big scanning session.
+
+Cards in Recently Deleted are not in the backup.
 
 To restore, choose the file on the same screen. The app checks it and shows what is inside before anything changes. **Add what is missing** keeps your cards. **Replace my library** puts everything back as it was, and keeps a safety copy first.
 
