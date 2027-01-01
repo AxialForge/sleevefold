@@ -2,11 +2,14 @@
 
 Last changed {{updated}}
 
-These terms are for the app {{name}} by {{developer}}. By using the app you agree to them. If you don't agree, please don't use it.
+These terms are for the app {{name}} by {{developer}}, on iPhone and on Android. By using the app you agree to them. If you don't agree, please don't use it.
 
 ## What you may do
 
-Use the app on your own Apple devices for your own collection, as Apple's rules for the App Store allow. [Apple's standard license agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies as well.
+Use the app on your own devices for your own collection.
+
+- **From the App Store:** Apple's rules for the store and [Apple's standard license agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) apply as well.
+- **From Google Play:** the [Google Play terms of service](https://play.google.com/about/play-terms/) apply as well.
 
 ## What you may not do
 
@@ -18,7 +21,7 @@ Your cards, photos and notes are yours. We claim no rights to them and don't rec
 
 ## Your backups
 
-Your library is only on your iPhone, and in its iCloud backup if you use that, until you save a backup somewhere else. Making backups and keeping them safe is up to you. We have no copy and can't restore anything for you.
+Your library is only on your phone, and on iPhone in its iCloud backup if you use that, until you save a backup somewhere else. Making backups and keeping them safe is up to you. We have no copy and can't restore anything for you.
 
 ## Estimates are not appraisals
 
@@ -26,7 +29,7 @@ The app can be wrong. Card matches, versions, quality estimates and hints about 
 
 ## Price
 
-The app is free. If paid features come later, the App Store will show the price before you buy, and Apple will handle payment and refunds.
+The app has no ads. The iPhone app is free. If the app or a part of it costs something, the store shows the price before you buy, and handles the payment. Refunds follow the rules of that store and the law.
 
 ## Names and trademarks
 
@@ -46,4 +49,4 @@ We may change the app or these terms. The current terms are always on this page,
 
 ## Contact
 
-[Contact page]({{contact}}). Reports there are public, so leave out anything private.
+Write to [{{email}}](mailto:{{email}}), or post on the [contact page]({{contact}}). Posts there are public, so leave out anything private.

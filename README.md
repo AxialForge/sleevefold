@@ -1,6 +1,8 @@
-# Website for the card app
+# Sleevefold website
 
-Not published. It goes online only after the name is cleared, the release audit is passed and the owner says yes.
+Features, manual, releases, privacy policies and terms of Sleevefold for iPhone and Android: https://axialforge.github.io/sleevefold/
+
+GitHub Pages serves `docs/` from `main`, so every push to `main` is live within minutes.
 
 - `config.json`: the app's name and other facts, used on every page. Changing the name here changes it everywhere.
 - Layout: the AxialForge project style from the shopdeck site (`assets/house.css`, a copy). `assets/style.css` adds the demos.
@@ -8,10 +10,12 @@ Not published. It goes online only after the name is cleared, the release audit 
 - `content/`: the texts. `assets/`: style and script. `build.py` puts them together in `docs/`.
 - Build: `python3 build.py` (needs the `markdown` package). Look at it: `python3 -m http.server -d docs 8123`.
 - `base` is the folder the site lives in, such as `/cards/` for a project page on GitHub. Only the "not found" page needs it.
-- `noindex` keeps search engines away. Set it to false when the site goes public.
+- `noindex` keeps search engines away. It is off since the site went public.
 
 Rules: no real card pictures, logos or Pokémon names in drawings. No trackers, cookies, outside fonts or scripts.
-The privacy text must say the same as the app (Settings, Privacy) and `docs/appstore/privacy-policy.md`.
+Each privacy text must say the same as its app (Settings, Privacy): `privacy/iphone.md` as `docs/appstore/privacy-policy.md` in the iPhone repo, `privacy/android.md` as `docs/play/privacy-policy.md` in the Android repo.
+In a text, `((iPhone))` and `((Android))` mark what only that app has, and `{{root}}` is the way back to the front page. When a feature reaches the other app, change the marks, the table in `content/home.html` and `content/releases.md`.
+Never rename a page under `/privacy/` after release: the stores link to it.
 
 ## Continue on another computer
 
@@ -30,16 +34,18 @@ Edit `content/`, `assets/` and `config.json`, never `docs/`: every build deletes
 | `/` | Features, with the demos | `content/home.html` |
 | `/manual/` | Manual, with animated how-tos | `content/manual.md`, `content/how.json` |
 | `/troubleshooting/` | Troubleshooting | `content/troubleshooting.md` |
-| `/privacy/` | Privacy policy | `content/privacy.md` |
+| `/releases/` | What is new, per app | `content/releases.md` |
+| `/legal/` | All policies, terms and notices for both stores | `content/legal.md` |
+| `/privacy/` | Chooser, and how the two policies differ | `content/privacy.md` |
+| `/privacy/iphone/` | Privacy policy for the App Store | `content/privacy/iphone.md` |
+| `/privacy/android/` | Privacy policy for Google Play | `content/privacy/android.md` |
 | `/terms/` | Terms of use | `content/terms.md` |
 | `/about/` | About, credits, contact | `content/about.md` |
 | `404.html` | Page not found | in `build.py` |
 
 **Unfinished.**
 
-- The site is not online. Before that: trademark clearance of the name, the release audit, and the owner's yes.
-- `noindex` is still on. Turn it off when the site goes public.
-- `status` says "Coming to the App Store", and there is no store link yet.
+- `status` says "In development for iPhone and Android", and there are no store links yet.
 - `updated` is the date shown on the privacy and terms pages. Change it when those texts change.
 - The app already links to the planned address, so the site must be live before the app is released.
 

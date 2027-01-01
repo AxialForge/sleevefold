@@ -65,6 +65,19 @@ if ($("#foil")) {
 function choose(sel, f) { const l = all(sel); l.forEach(b => b.onclick = () => { l.forEach(x => x.setAttribute("aria-pressed", x === b)); f(b); }); l.forEach(b => b.hasAttribute("aria-pressed") || b.setAttribute("aria-pressed", false)); }
 choose("button[data-foil]", b => $("#foil").dataset.foil = b.dataset.foil);
 
+// Do I own it?
+if ($("#checked")) {
+  const own = { Emberfox: ["You have 2", "Binder “Favorites”, page 3, and one in the trade box."], Glowjelly: ["You don't have it", "Put it on your wishlist, or add it when it's yours."], Voltgoat: ["You have 1", "In the box “Doubles”, behind the divider for its set."] };
+  const check = n => { $("#checked").replaceChildren(card(n)); const b = document.createElement("b"), p = document.createElement("p"); [b.textContent, p.textContent] = own[n]; $("#answer").classList.toggle("new", n === "Glowjelly"); $("#answer").replaceChildren(b, p); };
+  choose("button[data-check]", b => check(b.dataset.check)); check("Emberfox");
+}
+
+// Make a share card.
+if ($("#share")) {
+  const own = $("#line-own"), write = () => $("#share-line").textContent = own.value; own.oninput = write; write(); $("#share-card").append(card("Moonmoth"));
+  choose("button[data-look]", b => $("#share").dataset.look = b.dataset.look); choose("button[data-shape]", b => $("#share").dataset.shape = b.dataset.shape);
+}
+
 // Empty spots.
 if ($("#line")) {
   const line = $("#line"), arrow = () => { const e = document.createElement("em"); e.textContent = "›"; e.ariaHidden = "true"; return e; }, leaf = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4C10 4 4 9 4 16c0 1 .2 2 .5 3 2-6 6-9 11-10-4 2-7 5-9 10 8 2 14-4 13.5-15Z" fill="#2f8a55"/></svg>';
@@ -124,7 +137,7 @@ const SCENES = {
     steps: [{ real: { t: at(85, 125) }, cam: { t: at(85, 125, 0, 1.15), ...off }, glare: { opacity: 1, t: at(0, 0) }, app: { t: at(262, 125) }, fill: off, btn: on, tap: { t: at(306, 214), ...on } }, { tap: off, cam: { t: at(85, 125), ...on } }, { cam: { t: at(92, 121, 7) }, glare: { opacity: 0, t: at(46, 40) } }, { cam: { t: at(85, 125, 0, 1.15), ...off }, fill: on, btn: off }] },
   putback: { svg: part("lib", phone(`<text y="-84" text-anchor="middle" font-size="11" font-weight="700" fill="#121316">Library</text>` + grid9.slice(0, 6).map(([x, y], i) => slot(x, y + 2) + (i === 4 ? "" : `<g transform="translate(${x} ${y + 2})">${mini(NAMES[i], 28)}</g>`)).join(""))) + part("bin", phone(`<text y="-84" text-anchor="middle" font-size="10" font-weight="700" fill="#121316">Recently Deleted</text><text y="50" text-anchor="middle" font-size="10" fill="#555b66">30 days left</text><g data-p="back" ><g transform="translate(0 80)">${pill("Put back", 74, "#1e50e5", "#fff", 10)}</g></g>`)) + part("card", mini("Rockling", 28)) + part("tap", finger),
     steps: [{ lib: { t: at(95, 125) }, bin: { t: at(265, 125), opacity: .35 }, back: off, card: { t: at(95, 127) }, tap: { t: at(104, 140), ...on } }, { bin: on, tap: off, card: { t: at(265, 114, 0, 2.1) } }, { back: on, tap: { t: at(300, 206), ...on }, card: { t: at(95, 127), late: 700 } }] },
-  backup: { svg: part("old", phone(`<text y="-62" text-anchor="middle" font-size="10" font-weight="700" fill="#121316">Old iPhone</text>` + grid9.map(([x, y], i) => `<g transform="translate(${x * .72} ${y * .72 + 10})">${mini(NAMES[i], 20)}</g>`).join(""), 84, 160)) + part("cloud", `<path d="M-36 22h70c22 0 24-28 4-32 0-26-36-32-46-10-18-6-32 6-28 20-20 2-18 22 0 22Z" fill="#fff" stroke="#1e50e5" stroke-width="3"/>`) + part("new", phone(`<text y="-62" text-anchor="middle" font-size="10" font-weight="700" fill="#121316">New iPhone</text>` + grid9.map(([x, y]) => slot(x * .72, y * .72 + 10, 20)).join("") + `<g data-p="all">${grid9.map(([x, y], i) => `<g transform="translate(${x * .72} ${y * .72 + 10})">${mini(NAMES[i], 20)}</g>`).join("")}</g>`, 84, 160)) + part("file", `<path d="M-19-25h26l12 12v38h-38Z" fill="#ffd21f" stroke="#141d38" stroke-width="2.500"/><path d="M-10 0h20M-10 9h20" stroke="#141d38" stroke-width="3"/>`),
+  backup: { svg: part("old", phone(`<text y="-62" text-anchor="middle" font-size="10" font-weight="700" fill="#121316">Old phone</text>` + grid9.map(([x, y], i) => `<g transform="translate(${x * .72} ${y * .72 + 10})">${mini(NAMES[i], 20)}</g>`).join(""), 84, 160)) + part("cloud", `<path d="M-36 22h70c22 0 24-28 4-32 0-26-36-32-46-10-18-6-32 6-28 20-20 2-18 22 0 22Z" fill="#fff" stroke="#1e50e5" stroke-width="3"/>`) + part("new", phone(`<text y="-62" text-anchor="middle" font-size="10" font-weight="700" fill="#121316">New phone</text>` + grid9.map(([x, y]) => slot(x * .72, y * .72 + 10, 20)).join("") + `<g data-p="all">${grid9.map(([x, y], i) => `<g transform="translate(${x * .72} ${y * .72 + 10})">${mini(NAMES[i], 20)}</g>`).join("")}</g>`, 84, 160)) + part("file", `<path d="M-19-25h26l12 12v38h-38Z" fill="#ffd21f" stroke="#141d38" stroke-width="2.500"/><path d="M-10 0h20M-10 9h20" stroke="#141d38" stroke-width="3"/>`),
     steps: [{ old: { t: at(62, 125) }, cloud: { t: at(180, 90), opacity: .4 }, new: { t: at(298, 125), opacity: .35 }, all: off, file: { t: at(62, 135), ...on } }, { cloud: on, file: { t: at(180, 92) } }, { new: on, file: { t: at(298, 135) } }, { all: on, file: { t: at(298, 135, 0, .3), ...off } }] },
 };
 const playing = new Set();

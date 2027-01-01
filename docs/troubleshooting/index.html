@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sleevefold, troubleshooting</title><meta name="description" content="What to do when something doesn&#x27;t work">
-<meta name="robots" content="noindex"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/house.css"><link rel="stylesheet" href="../assets/style.css"><script src="../assets/app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#page">Skip to the page</a>
-<header class="top"><div class="in"><a class="brand" href="../"><img src="../assets/icon.svg" alt="">Sleevefold</a><nav aria-label="Pages"><a href="../">Features</a><a href="../manual/">Manual</a><a href="../troubleshooting/" aria-current=page>Troubleshooting</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../about/">About</a></nav></div></header>
+<header class="top"><div class="in"><a class="brand" href="../"><img src="../assets/icon.svg" alt="">Sleevefold</a><nav aria-label="Pages"><a href="../">Features</a><a href="../manual/">Manual</a><a href="../troubleshooting/" aria-current=page>Troubleshooting</a><a href="../releases/">Releases</a><a href="../legal/">Legal</a><a href="../about/">About</a></nav></div></header>
 <main id="page" tabindex="-1"><div class="pagehead"><div class="in"><h1>Troubleshooting</h1>
-<p>Find what you see, then do what it says. If nothing helps, <a href="https://axialforge.github.io/app-policies/contact/">write to us</a>.</p>
+<p>Find what you see, then do what it says. If nothing helps, <a href="#tell-us-about-it">write to us</a>.</p>
+<p>What only one of the two apps has is marked <span class="os ios">iPhone</span> or <span class="os android">Android</span>.</p>
 <div class="find"><label for="q">Search the troubleshooting page</label><input id="q" type="search" autocomplete="off" placeholder="glare"><p id="hits" role="status"></p></div></div></div><div class="in cols"><nav class="toc" aria-label="On this page"><ul><li><a href="#first-make-a-backup">First, make a backup</a></li><li><a href="#the-camera">The camera</a></li><li><a href="#the-wrong-card">The wrong card</a></li><li><a href="#cards-that-seem-to-be-missing">Cards that seem to be missing</a></li><li><a href="#i-deleted-something-by-mistake">I deleted something by mistake</a></li><li><a href="#the-app-is-slow-or-stutters">The app is slow or stutters</a></li><li><a href="#photos-take-too-much-space">Photos take too much space</a></li><li><a href="#backups">Backups</a></li><li><a href="#the-library-won-t-open">The library won't open</a></li><li><a href="#is-my-card-real">Is my card real?</a></li><li><a href="#tell-us-about-it">Tell us about it</a></li></ul></nav><div class="text"><section class="part"><h2 id="first-make-a-backup">First, make a backup</h2>
-<p>Your library is only on your iPhone, and in its iCloud backup if you use that, until you save a backup somewhere else. <strong>Don't delete the app to fix a problem.</strong> That deletes your cards too.</p>
+<p>Your library is only on your phone, and on iPhone in its iCloud backup if you use that, until you save a backup somewhere else. <strong>Don't delete the app to fix a problem.</strong> That deletes your cards too.</p>
 </section><section class="part"><h2 id="the-camera">The camera</h2>
 <figure class="how" data-how="glare"><div class="stagebox" aria-hidden="true"></div><figcaption><strong>Get rid of a light spot</strong><ol><li>A lamp shines on the card and hides the number.</li><li>Move the lamp to the side, or tilt the card.</li><li>The number is clear, and the photo is taken.</li></ol></figcaption></figure>
 <div class="scroll"><table class="tbl">
@@ -45,8 +46,12 @@
 <td>Move the lamp a little. The app also tries to fill the spot from a darker photo</td>
 </tr>
 <tr>
-<td><strong>Blurry</strong></td>
+<td><strong>Blurry</strong> <span class="os ios">iPhone</span></td>
 <td>Move back a little, add light and wipe the lens</td>
+</tr>
+<tr>
+<td><strong>Not in focus</strong> <span class="os android">Android</span></td>
+<td>Move the phone closer or further away, as the app says. Add light and wipe the lens. The button still takes a photo</td>
 </tr>
 <tr>
 <td><strong>Let go of the card</strong></td>
@@ -58,15 +63,15 @@
 </tr>
 <tr>
 <td><strong>Camera access is off</strong></td>
-<td>iPhone Settings, Apps, Sleevefold, Camera. Or choose photos instead</td>
+<td>In your phone's Settings, open Apps, Sleevefold, and turn on Camera (on Android under Permissions). Or choose photos instead</td>
 </tr>
 <tr>
-<td><strong>Your iPhone is too hot</strong></td>
+<td><strong>Your iPhone is too hot</strong> or <strong>Your phone is too hot</strong></td>
 <td>Let it cool. Scanning goes on by itself, and your scans are kept</td>
 </tr>
 <tr>
 <td><strong>The camera stopped</strong></td>
-<td>Tap <strong>Start the camera again</strong>. If that doesn't help, restart the iPhone</td>
+<td>Tap <strong>Start the camera again</strong>. If that doesn't help, restart the phone</td>
 </tr>
 </tbody>
 </table></div>
@@ -80,28 +85,30 @@
 <ul>
 <li>Look in <strong>Review</strong> on the camera. Scans wait there until you add them.</li>
 <li>Clear the search and the filters in the Library.</li>
-<li>With <strong>Stack duplicates</strong> on, copies lie under one tile. The number on it says how many.</li>
-<li>Look in <strong>Settings, Recently Deleted</strong>.</li>
+<li><span class="os ios">iPhone</span> With <strong>Stack duplicates</strong> on, copies lie under one tile. The number on it says how many.</li>
+<li><span class="os ios">iPhone</span> Look in <strong>Settings, Recently Deleted</strong>.</li>
 </ul>
 </section><section class="part"><h2 id="i-deleted-something-by-mistake">I deleted something by mistake</h2>
-<figure class="how" data-how="putback"><div class="stagebox" aria-hidden="true"></div><figcaption><strong>Put a deleted card back</strong><ol><li>You delete a card.</li><li>It waits in <b>Settings, Recently Deleted</b> for 30 days.</li><li>Tap it and choose <b>Put back in the library</b>.</li></ol></figcaption></figure>
+<p><span class="os android">Android</span> Open a backup from before and choose <strong>Add what is missing</strong>. Without one, the card can't come back.</p>
+<p><span class="os ios">iPhone</span> Put it back from Recently Deleted:</p>
+<figure class="how" data-how="putback"><div class="stagebox" aria-hidden="true"></div><figcaption><strong>Put a deleted card back (iPhone)</strong><ol><li>You delete a card.</li><li>It waits in <b>Settings, Recently Deleted</b> for 30 days.</li><li>Tap it and choose <b>Put back in the library</b>.</li></ol></figcaption></figure>
 <p>Open <strong>Settings, Recently Deleted</strong>, tap the card and choose <strong>Put back in the library</strong>. Cards are kept there for 30 days. Older ones can come back from a backup with <strong>Add what is missing</strong>.</p>
 </section><section class="part"><h2 id="the-app-is-slow-or-stutters">The app is slow or stutters</h2>
 <p>Restart the app first. Very large libraries take a moment after an update. If it goes on, tell us which screen you were on and what you had just tapped.</p>
 </section><section class="part"><h2 id="photos-take-too-much-space">Photos take too much space</h2>
 <p>Turn on <strong>Save smaller photos</strong> in Settings. New photos then take about a third of the space. Photos you already have stay as they are.</p>
 </section><section class="part"><h2 id="backups">Backups</h2>
-<p><strong>The backup won't open.</strong> Make sure the file was copied completely, and try it again from iCloud Drive or your computer. The app never changes your library before the whole file has been checked.</p>
+<p><strong>The backup won't open.</strong> Make sure the file was copied completely, and try it again from where you saved it. The app never changes your library before the whole file has been checked.</p>
 <p><strong>The restore was interrupted.</strong> Open the app again. It puts the library in order: back to how it was, or on to the end.</p>
 <p><strong>The file isn't locked.</strong> Anyone who has it can see your cards, photos and notes. Keep it somewhere you trust, and only open backups you made yourself.</p>
 </section><section class="part"><h2 id="the-library-won-t-open">The library won't open</h2>
-<p>Restart the iPhone and open the app again. If it still won't open, choose <strong>Start empty and restore a backup</strong>. The old library is set aside, not deleted.</p>
+<p>Restart the phone and open the app again. If it still won't open, choose <strong>Start empty and restore a backup</strong>. The old library is set aside, not deleted.</p>
 </section><section class="part"><h2 id="is-my-card-real">Is my card real?</h2>
 <p>The app can point out unusual printing, but it can miss fakes and it can be wrong about real cards. Ask an expert before you buy or sell something valuable.</p>
 </section><section class="part"><h2 id="tell-us-about-it">Tell us about it</h2>
-<p>Use the <a href="https://axialforge.github.io/app-policies/contact/">contact page</a>. Say which screen you were on, what you tapped, and which version you have (Settings, About).</p>
-<p>Only the newest version in the App Store gets repairs, so update first. Reports are read as time allows, and we can't promise an answer.</p>
-<p>Reports there are public. Leave out your name, your address and what your collection is worth. Never post a backup file.</p></section></div></div></main>
-<footer><div class="in"><span>© 2026 AxialForge</span><a href="../manual/">Manual</a><a href="../troubleshooting/">Troubleshooting</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="https://axialforge.github.io/app-policies/contact/">Report a problem</a><span class="r">No cookies, trackers or outside fonts.</span>
+<p>Write to <a href="mailto:contact@axial-forge.com">contact@axial-forge.com</a>, or post on the public <a href="https://axialforge.github.io/app-policies/contact/">contact page</a>. Say whether you have an iPhone or Android, which screen you were on, what you tapped, and which version you have (Settings, About).</p>
+<p>Only the newest version gets repairs, so update first. Reports are read as time allows, and we can't promise an answer.</p>
+<p>Posts on the contact page are public. Leave out your name, your address and what your collection is worth. Never post a backup file.</p></section></div></div></main>
+<footer><div class="in"><span>© 2026 AxialForge</span><a href="../manual/">Manual</a><a href="../troubleshooting/">Troubleshooting</a><a href="../releases/">Releases</a><a href="../legal/">Legal</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../about/#contact">Contact</a><span class="r">No cookies, trackers or outside fonts.</span>
 <p class="fine">Sleevefold is unofficial. It is not affiliated with, endorsed by or sponsored by any card publisher or grading company.</p></div></footer>
 </body></html>

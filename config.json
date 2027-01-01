@@ -1,10 +1,12 @@
 {
   "name": "Sleevefold",
   "developer": "AxialForge",
+  "email": "contact@axial-forge.com",
   "contact": "https://axialforge.github.io/app-policies/contact/",
   "ios": "18",
+  "android": "9",
   "updated": "December 31, 2026",
-  "status": "Coming to the App Store",
+  "status": "In development for iPhone and Android",
   "base": "/sleevefold/",
-  "noindex": true
+  "noindex": false
 }
