@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleevefold: Scan and sort your trading cards on iPhone</title><meta name="description" content="Scan and sort your trading cards on iPhone">
+<meta name="robots" content="noindex"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/house.css"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to the page</a>
+<header class="top"><div class="in"><a class="brand" href="./"><img src="assets/icon.svg" alt="">Sleevefold</a><nav aria-label="Pages"><a href="./" aria-current=page>Features</a><a href="manual/">Manual</a><a href="troubleshooting/">Troubleshooting</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="about/">About</a></nav></div></header>
+<main id="page" tabindex="-1"><section class="hero"><div class="in">
+  <div>
+    <img class="appicon" src="assets/icon.svg" alt="">
+    <h1>A home for every card you own.</h1>
+    <p class="lede">Point your iPhone at a trading card. Sleevefold reads it, keeps your own photo, and remembers which pocket of which binder it lives in.</p>
+    <div class="cta"><a class="btn pri" href="#features">See what it does</a><a class="btn ghost" href="manual/">Read the manual</a></div>
+    <p class="meta">Coming to the App Store. Free, for iPhone with iOS 18 or later.</p>
+  </div>
+  <div class="play" id="play">
+    <div class="pockets" id="pockets" aria-label="A binder page with nine pockets" role="group"></div>
+    <div class="table">
+      <div class="view" id="view"><div class="deck" id="deck"></div><i></i><i></i><i></i><i></i><b class="beam"></b></div>
+      <div class="told" id="told" role="status"><p>Try it: nine cards, nine empty pockets.</p></div>
+      <div class="acts" id="acts"></div>
+    </div>
+    <noscript><p>The demo needs JavaScript. Everything else works without it.</p></noscript>
+  </div>
+</div></section>
+
+<section class="band" id="features"><div class="in">
+  <span class="tag">Features</span>
+  <h2>What Sleevefold does</h2>
+  <p class="lede">Cards pile up in binders, boxes and drawers. The app keeps track of what you have, where it is and what is missing. Try each part right here.</p>
+
+  <div class="feature"><div class="text"><h3>Duplicates lie on a stack</h3>
+    <p>Copies of one card take one spot, with a number on it. Every copy keeps its own photo, so you can pick the best one to keep and trade the rest.</p>
+    <label class="switch"><input type="checkbox" id="stack" checked><span></span>Stack duplicates</label></div>
+    <div class="shot pad"><div class="tiles" id="tiles" aria-hidden="true"></div></div></div>
+
+  <div class="feature flip"><div class="text"><h3>Same card, different version</h3>
+    <p>A card can be plain, have a shiny picture, or shine all around it. Tilt it and watch what sparkles. The app looks for the same thing and suggests a version.</p>
+    <div class="pick" role="group" aria-label="Version"><button data-foil="none">Normal</button><button data-foil="art" aria-pressed="true">Holo</button><button data-foil="around">Reverse holo</button></div>
+    <label class="slide">Tilt the card <input type="range" id="tilt" min="-100" max="100" value="30"></label></div>
+    <div class="shot pad"><div class="stage"><div class="card-pic big" id="foil" data-foil="art"></div></div></div></div>
+
+  <div class="feature"><div class="text"><h3>See what is missing</h3>
+    <p>Sets and evolution lines leave a spot for the cards you don't have yet. If you know them by heart, let empty spots say only “Need”.</p>
+    <div class="pick" role="group" aria-label="Empty spots show"><button data-need="name" aria-pressed="true">Name</button><button data-need="need">Need</button></div></div>
+    <div class="shot pad"><div class="line" id="line"></div></div></div>
+
+  <div class="feature flip"><div class="text"><h3>Badges for real progress</h3>
+    <p>108 medals for sets, families, card types and milestones, from bronze to full color. Drag this one to turn it.</p>
+    <div class="pick" role="group" aria-label="Step"><button data-medal="0">10 cards</button><button data-medal="1" aria-pressed="true">100 cards</button><button data-medal="2">500 cards</button><button data-medal="3">2,500 cards</button></div></div>
+    <div class="shot pad"><div class="stage"><div class="medal" id="medal" role="img" aria-label="A medal for 100 cards"></div></div></div></div>
+
+  <div class="grid g3">
+    <div class="card"><h3>Scan your way</h3><p>One card, up to 16 loose cards in one photo, a whole binder page, or a graded card in its case. On a table, in your hand, or under a stand.</p></div>
+    <div class="card"><h3>It asks when unsure</h3><p>Every match has a score. Below your limit, the app shows the likeliest cards and lets you choose.</p></div>
+    <div class="card"><h3>Glare removed</h3><p>For binder pages, six photos become one. Each sees behind the reflections of the others.</p></div>
+    <div class="card"><h3>Binders like at home</h3><p>Binders with 4, 9, 12 or 16 pockets a page, boxes with dividers, slab cases. Use a photo of the real cover.</p></div>
+    <div class="card"><h3>Do I own this one?</h3><p>Hold a card up in <strong>Check</strong> and know before you buy it twice.</p></div>
+    <div class="card"><h3>Quality check</h3><p>Measures centering and looks for worn corners. An estimate, never an official grade.</p></div>
+    <div class="card"><h3>Goals, wishes and trades</h3><p>Progress by region and set, a wishlist that clears itself, and spares marked for trade while the best copy stays yours.</p></div>
+    <div class="card"><h3>Serial numbers</h3><p>Every card has its own number, such as #42. Write it on the sleeve and find the card again. Off until you want it.</p></div>
+    <div class="card"><h3>Recently Deleted</h3><p>A card you delete waits for 30 days, with its photo, notes and place.</p></div>
+    <div class="card"><h3>One backup file</h3><p>Cards, photos, binders and open scans in one file you keep where you like. Also exports a spreadsheet.</p></div>
+    <div class="card"><h3>Widgets and Siri</h3><p>Seven widgets, two Control Center buttons and Shortcuts.</p></div>
+    <div class="card"><h3>Learn by doing</h3><p>Eight short lessons with practice cards. Four themes, light and dark.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="how"><div class="in">
+  <span class="tag">How it works</span>
+  <h2>What happens to your cards and photos</h2>
+  <p class="lede">Everything happens on your iPhone. Here is all of it, in plain words.</p>
+  <div class="grid g2">
+    <div class="card"><h3>The camera reads the card</h3><p>The iPhone finds the edges, then reads the name and the small number. No photo is uploaded.</p></div>
+    <div class="card"><h3>The card list is built in</h3><p>More than 40,000 cards are inside the app, so it also works at a card show without a connection.</p></div>
+    <div class="card"><h3>You have the last word</h3><p>New scans wait in <strong>Review</strong>. Nothing in your library changes by itself.</p></div>
+    <div class="card"><h3>Nothing phones home</h3><p>No account, no ads, no tracking. Photos leave the iPhone only when you share them or save a backup elsewhere. <a href="privacy/">Privacy policy</a></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="questions"><div class="in">
+  <span class="tag">Questions</span>
+  <h2>Questions and known limits</h2>
+  <details><summary>Is it free?</summary><p>Yes, and it has no ads.</p></details>
+  <details><summary>Does it show what my cards are worth?</summary><p>No. It keeps your collection and doesn't look up prices.</p></details>
+  <details><summary>What if I get a new iPhone?</summary><p>Make a backup, open it on the new iPhone, and everything is there. The <a href="manual/#move-to-a-new-iphone">manual</a> shows how.</p></details>
+  <details><summary>Which languages of cards can it read?</summary><p>Twelve. English, French and German work best. Many Asian sets are missing or incomplete.</p></details>
+  <details><summary>Is there an Android or iPad version?</summary><p>Not at the moment. The app is for iPhone.</p></details>
+  <details><summary>Known limits</summary><ul><li>Early Japanese cards print no number, so you often have to pick them yourself.</li><li>Very new and very rare cards can be missing from the list. You can keep them with your own photo and name.</li><li>Backups are made by hand. Without one, deleting the app deletes your library.</li></ul></details>
+  <details><summary>Something doesn't work</summary><p>Look in <a href="troubleshooting/">Troubleshooting</a>, or <a href="https://axialforge.github.io/app-policies/contact/">tell us</a>.</p></details>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 AxialForge</span><a href="manual/">Manual</a><a href="troubleshooting/">Troubleshooting</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="https://axialforge.github.io/app-policies/contact/">Report a problem</a><span class="r">No cookies, trackers or outside fonts.</span>
+<p class="fine">Sleevefold is unofficial. It is not affiliated with, endorsed by or sponsored by any card publisher or grading company.</p></div></footer>
+</body></html>
